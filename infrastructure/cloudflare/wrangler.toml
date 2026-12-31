@@ -11,5 +11,10 @@ database_name = "hospitalos-db"
 binding = "MEDIA_BUCKET"
 bucket_name = "hospitalos-media"
 
+[assets]
+directory = "../../apps/web/dist"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
 # Set JWT_SECRET securely via:
 #   npx wrangler secret put JWT_SECRET
