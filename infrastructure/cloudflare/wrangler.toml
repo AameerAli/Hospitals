@@ -6,7 +6,6 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "DB"
 database_name = "hospitalos-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
 
 [[r2_buckets]]
 binding = "MEDIA_BUCKET"
