@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://aureliacare.example/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://aureliacare.example/about</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aureliacare.example/departments</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://aureliacare.example/doctors</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://aureliacare.example/services</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aureliacare.example/facilities</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aureliacare.example/diagnostics</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aureliacare.example/patient-info</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aureliacare.example/gallery</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aureliacare.example/testimonials</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aureliacare.example/faqs</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aureliacare.example/contact</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aureliacare.example/appointment</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://aureliacare.example/privacy-policy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://aureliacare.example/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>

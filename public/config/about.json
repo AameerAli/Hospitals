@@ -1,0 +1,73 @@
+{
+  "eyebrow": "About Aurelia Hospital",
+  "title": "Built for Clinical Integrity & Human Warmth",
+  "lead": "Founded in 2011 in Indiranagar, Bengaluru, Aurelia Multispeciality Hospital is a 350-bed tertiary care institution accredited by NABH and NABL.",
+  "heroImage": {
+    "src": "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1400&q=85",
+    "alt": "Aurelia Multispeciality Hospital main building interior"
+  },
+  "vision": "To be India’s most trusted neighborhood tertiary hospital defined by clinical transparency and zero-compromise patient safety.",
+  "mission": "Deliver accessible, protocol-driven healthcare powered by multidisciplinary specialists and ethical pricing.",
+  "story": [
+    "Every care pathway at Aurelia is designed around evidence-based protocols, clear communication with families, and dignified recovery environments.",
+    "From preventive heart screenings to complex robotic joint replacements and neonatal intensive care, our departments operate under unified quality governance."
+  ],
+  "metrics": [
+    { "value": "350+", "label": "Licensed Beds" },
+    { "value": "15+", "label": "Years Serving Bengaluru" },
+    { "value": "8,500+", "label": "Angioplasties Performed" },
+    { "value": "24×7", "label": "Emergency & Cath Lab" }
+  ],
+  "values": [
+    {
+      "title": "Patient Safety First",
+      "description": "Strict infection-control protocols, dual-verification medication safety, and continuous ICU monitoring."
+    },
+    {
+      "title": "Radical Transparency",
+      "description": "Upfront fee estimates, written treatment explanations, and ethical diagnostic recommendations."
+    },
+    {
+      "title": "Compassionate Nursing",
+      "description": "Low nurse-to-patient ratios in critical care units so families always feel informed and supported."
+    }
+  ],
+  "accreditations": [
+    {
+      "id": "cert-nabh",
+      "name": "NABH Full Hospital Accreditation",
+      "category": "NABH",
+      "issuingAuthority": "National Accreditation Board for Hospitals",
+      "certificateNumber": "NABH-H-2024-8821",
+      "issueDate": "2024-03-15",
+      "expiryDate": "2028-03-14",
+      "verificationUrl": "https://nabh.co",
+      "description": "Highest tier national accreditation for patient safety and clinical quality standards.",
+      "status": "valid"
+    },
+    {
+      "id": "cert-nabl",
+      "name": "NABL Medical Laboratory Accreditation",
+      "category": "NABL",
+      "issuingAuthority": "National Accreditation Board for Testing & Calibration Labs",
+      "certificateNumber": "MC-4910-NABL",
+      "issueDate": "2024-01-10",
+      "expiryDate": "2028-01-09",
+      "verificationUrl": "https://nabl-india.org",
+      "description": "Certified pathology, microbiology and biochemistry laboratory precision.",
+      "status": "valid"
+    },
+    {
+      "id": "cert-iso",
+      "name": "ISO 9001:2015 Quality Management",
+      "category": "ISO",
+      "issuingAuthority": "TÜV SÜD South Asia",
+      "certificateNumber": "ISO-9001-2025-119",
+      "issueDate": "2025-06-01",
+      "expiryDate": "2028-05-31",
+      "verificationUrl": "https://www.tuvsud.com",
+      "description": "Standardized quality assurance across inpatient, outpatient and diagnostic workflows.",
+      "status": "valid"
+    }
+  ]
+}

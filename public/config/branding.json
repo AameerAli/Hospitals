@@ -1,0 +1,10 @@
+{
+  "brandName": "Aurelia",
+  "brandSubtext": "Multispeciality Hospital",
+  "logo": "/resources/logo/logo.svg",
+  "logoAlt": "Aurelia Multispeciality Hospital logo",
+  "favicon": "/resources/logo/favicon.svg",
+  "fallbackImage": "/resources/icons/placeholder.svg",
+  "copyrightText": "© 2026 Aurelia Healthcare Pvt. Ltd. All rights reserved.",
+  "accreditationBadge": "NABH Full Hospital Accreditation"
+}

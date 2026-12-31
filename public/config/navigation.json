@@ -1,0 +1,48 @@
+{
+  "header": [
+    { "label": "Home", "path": "/" },
+    { "label": "About", "path": "/about" },
+    { "label": "Departments", "path": "/departments" },
+    { "label": "Doctors", "path": "/doctors" },
+    { "label": "Services", "path": "/services" },
+    { "label": "Facilities", "path": "/facilities" },
+    { "label": "Diagnostics", "path": "/diagnostics" },
+    { "label": "Gallery", "path": "/gallery" },
+    { "label": "Contact", "path": "/contact" }
+  ],
+  "primaryCta": {
+    "label": "Book Enquiry",
+    "path": "/appointment"
+  },
+  "footerColumns": [
+    {
+      "title": "Hospital",
+      "links": [
+        { "label": "About Us", "path": "/about" },
+        { "label": "Departments", "path": "/departments" },
+        { "label": "Our Doctors", "path": "/doctors" },
+        { "label": "Facilities", "path": "/facilities" },
+        { "label": "Gallery", "path": "/gallery" }
+      ]
+    },
+    {
+      "title": "Patient Care",
+      "links": [
+        { "label": "Medical Services", "path": "/services" },
+        { "label": "Diagnostic Services", "path": "/diagnostics" },
+        { "label": "Patient Information", "path": "/patient-info" },
+        { "label": "Appointment Enquiry", "path": "/appointment" },
+        { "label": "Testimonials", "path": "/testimonials" },
+        { "label": "FAQs", "path": "/faqs" }
+      ]
+    },
+    {
+      "title": "Legal & Support",
+      "links": [
+        { "label": "Contact Us", "path": "/contact" },
+        { "label": "Privacy Policy", "path": "/privacy-policy" },
+        { "label": "Terms & Conditions", "path": "/terms" }
+      ]
+    }
+  ]
+}

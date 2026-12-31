@@ -1,0 +1,50 @@
+{
+  "eyebrow": "Campus Tour",
+  "title": "Inside Aurelia Hospital",
+  "description": "A glimpse into our patient suites, surgical infrastructure, diagnostic centers, and healing environments.",
+  "categories": ["All", "Campus", "Clinical", "Diagnostics", "Patient Care"],
+  "items": [
+    {
+      "id": "g1",
+      "title": "Main Atrium & Reception",
+      "category": "Campus",
+      "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80",
+      "alt": "Aurelia Hospital main atrium and patient reception"
+    },
+    {
+      "id": "g2",
+      "title": "Inpatient Corridor",
+      "category": "Campus",
+      "src": "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1000&q=80",
+      "alt": "Clean inpatient wing corridor at Aurelia Hospital"
+    },
+    {
+      "id": "g3",
+      "title": "Modular Surgical Suite",
+      "category": "Clinical",
+      "src": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1000&q=80",
+      "alt": "Modular laminar-flow operation theatre"
+    },
+    {
+      "id": "g4",
+      "title": "High-Field MRI Diagnostics",
+      "category": "Diagnostics",
+      "src": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1000&q=80",
+      "alt": "3 Tesla MRI diagnostic imaging suite"
+    },
+    {
+      "id": "g5",
+      "title": "Cardiology Consultation",
+      "category": "Patient Care",
+      "src": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1000&q=80",
+      "alt": "Doctor reviewing cardiac diagnostic results"
+    },
+    {
+      "id": "g6",
+      "title": "Pediatric Wellness Wing",
+      "category": "Patient Care",
+      "src": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1000&q=80",
+      "alt": "Pediatric consultation and family care wing"
+    }
+  ]
+}

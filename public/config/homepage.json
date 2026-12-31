@@ -1,0 +1,76 @@
+{
+  "hero": {
+    "badge": "NABH Full Hospital Accreditation",
+    "headlineLines": [
+      "Compassionate Precision Medicine,",
+      "Every Single Day."
+    ],
+    "subtitle": "NABH-accredited 350-bed tertiary care hospital in Bengaluru combining evidence-based clinical excellence with warm, patient-first hospitality.",
+    "primaryCta": {
+      "label": "Appointment Enquiry",
+      "path": "/appointment"
+    },
+    "secondaryCta": {
+      "label": "Explore Departments",
+      "path": "/departments"
+    },
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1400&q=85",
+        "alt": "Aurelia Multispeciality Hospital atrium and patient care campus"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1400&q=85",
+        "alt": "Modern clinical corridor and inpatient wing at Aurelia Hospital"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=1400&q=85",
+        "alt": "Advanced surgical and critical care environment"
+      }
+    ],
+    "slideIntervalMs": 6500,
+    "stats": [
+      { "value": "350+", "label": "Inpatient Beds" },
+      { "value": "4", "label": "Core Departments" },
+      { "value": "24×7", "label": "Emergency & Trauma" }
+    ]
+  },
+  "sections": [
+    { "id": "highlights", "enabled": true, "order": 1 },
+    { "id": "departments", "enabled": true, "order": 2 },
+    { "id": "doctors", "enabled": true, "order": 3 },
+    { "id": "services", "enabled": true, "order": 4 },
+    { "id": "accreditations", "enabled": true, "order": 5 },
+    { "id": "testimonials", "enabled": true, "order": 6 },
+    { "id": "faq", "enabled": true, "order": 7 },
+    { "id": "cta", "enabled": true, "order": 8 }
+  ],
+  "highlights": {
+    "eyebrow": "Why Families Trust Aurelia",
+    "title": "Clinical Rigor Meets Calm Hospitality",
+    "items": [
+      {
+        "number": "01",
+        "title": "Multidisciplinary Care",
+        "description": "Senior cardiologists, neurologists, orthopedic surgeons, and pediatricians collaborate on complex cases daily."
+      },
+      {
+        "number": "02",
+        "title": "Transparent Pricing",
+        "description": "Clear consultation fees, diagnostic rates, and preventive health packages published openly with zero hidden charges."
+      },
+      {
+        "number": "03",
+        "title": "24×7 Critical Care",
+        "description": "Round-the-clock emergency physicians, cardiac cath lab, 3T MRI diagnostics, and dedicated ICU nursing teams."
+      }
+    ]
+  },
+  "ctaBanner": {
+    "eyebrow": "Direct Patient Assistance",
+    "title": "Need to schedule a consultation or second opinion?",
+    "description": "Reach our front desk directly by phone, email, or WhatsApp for quick appointment guidance and OPD timings.",
+    "primaryLabel": "Enquire on WhatsApp",
+    "secondaryLabel": "View Contact Details"
+  }
+}

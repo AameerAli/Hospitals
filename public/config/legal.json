@@ -1,0 +1,38 @@
+{
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "December 2026",
+    "sections": [
+      {
+        "heading": "Static Website Architecture",
+        "body": "This website is a static informational portal for Aurelia Multispeciality Hospital. It does not require user accounts, does not use a backend database, and does not store sensitive patient medical information in browser storage."
+      },
+      {
+        "heading": "External Enquiries",
+        "body": "When you choose to contact us via WhatsApp, phone, or email, your message is handled directly by those external applications under their respective privacy policies."
+      },
+      {
+        "heading": "Updates to This Policy",
+        "body": "We may update this static policy document periodically to reflect operational or regulatory changes."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "lastUpdated": "December 2026",
+    "sections": [
+      {
+        "heading": "Medical Information Disclaimer",
+        "body": "Content published on this website is for general informational purposes only and does not replace professional medical advice, diagnosis, or emergency care."
+      },
+      {
+        "heading": "Fees & Scheduling",
+        "body": "Published consultation fees, diagnostic rates, and doctor timings are indicative and may be updated by the hospital. Final appointments and estimates are confirmed by our front desk."
+      },
+      {
+        "heading": "Emergencies",
+        "body": "For life-threatening emergencies, please call our 24×7 emergency helpline immediately or proceed to the nearest emergency department."
+      }
+    ]
+  }
+}

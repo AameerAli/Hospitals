@@ -1,0 +1,70 @@
+{
+  "siteUrl": "https://aureliacare.example",
+  "defaultTitle": "Aurelia Multispeciality Hospital | Bengaluru",
+  "defaultDescription": "NABH-accredited 350-bed tertiary care hospital in Indiranagar, Bengaluru offering Cardiology, Neurology, Orthopedics, Pediatrics, diagnostics, and 24x7 emergency care.",
+  "ogImage": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=85",
+  "twitterHandle": "@aureliahospital",
+  "locale": "en_IN",
+  "pages": {
+    "/": {
+      "title": "Aurelia Multispeciality Hospital | Bengaluru",
+      "description": "Compassionate precision medicine in Indiranagar, Bengaluru. Explore specialists, departments, diagnostics, and WhatsApp appointment enquiry."
+    },
+    "/about": {
+      "title": "About Us | Aurelia Multispeciality Hospital",
+      "description": "Learn about our clinical mission, NABH/NABL accreditations, and 350-bed tertiary care campus in Bengaluru."
+    },
+    "/departments": {
+      "title": "Departments | Aurelia Multispeciality Hospital",
+      "description": "Explore Cardiology, Neurology, Orthopedics, and Pediatrics centers of excellence."
+    },
+    "/doctors": {
+      "title": "Our Doctors | Aurelia Multispeciality Hospital",
+      "description": "Find senior specialists, qualifications, OPD timings, and consultation fees."
+    },
+    "/services": {
+      "title": "Medical Services & Packages | Aurelia Hospital",
+      "description": "Transparent pricing for consultations, diagnostics, and preventive health packages."
+    },
+    "/facilities": {
+      "title": "Facilities | Aurelia Multispeciality Hospital",
+      "description": "24x7 emergency bay, modular operation theatres, private suites, and in-house pharmacy."
+    },
+    "/diagnostics": {
+      "title": "Diagnostic Services | Aurelia Hospital",
+      "description": "NABL-accredited laboratory, 3T MRI, 128-slice CT, and cardiac diagnostics."
+    },
+    "/patient-info": {
+      "title": "Patient Information | Aurelia Hospital",
+      "description": "OPD preparation, admission checklist, and visiting hours."
+    },
+    "/gallery": {
+      "title": "Gallery | Aurelia Multispeciality Hospital",
+      "description": "View our hospital campus, clinical suites, and diagnostic centers."
+    },
+    "/testimonials": {
+      "title": "Patient Testimonials | Aurelia Hospital",
+      "description": "Verified stories from patients and families."
+    },
+    "/faqs": {
+      "title": "FAQs | Aurelia Multispeciality Hospital",
+      "description": "Answers to common questions about appointments, fees, and visiting hours."
+    },
+    "/contact": {
+      "title": "Contact Us | Aurelia Multispeciality Hospital",
+      "description": "Phone, emergency helpline, email, WhatsApp, and Google Maps directions in Indiranagar, Bengaluru."
+    },
+    "/appointment": {
+      "title": "Appointment Enquiry | Aurelia Hospital",
+      "description": "Send a quick appointment enquiry via WhatsApp, phone, or email."
+    },
+    "/privacy-policy": {
+      "title": "Privacy Policy | Aurelia Multispeciality Hospital",
+      "description": "Privacy information for this static hospital website."
+    },
+    "/terms": {
+      "title": "Terms & Conditions | Aurelia Multispeciality Hospital",
+      "description": "Website usage terms and medical information disclaimer."
+    }
+  }
+}

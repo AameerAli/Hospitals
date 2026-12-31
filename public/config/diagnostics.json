@@ -1,0 +1,39 @@
+{
+  "eyebrow": "NABL-Accredited Diagnostics",
+  "title": "Precision Laboratory & Imaging",
+  "description": "Fast turnaround pathology, biochemistry, and high-field radiology integrated directly with our specialist clinics.",
+  "items": [
+    {
+      "id": "3t-mri",
+      "name": "3 Tesla MRI Suite",
+      "category": "Radiology",
+      "turnaround": "Same-day reporting",
+      "description": "Wide-bore, low-noise high-resolution imaging for brain, spine, cardiac, and joint evaluations.",
+      "price": 6200
+    },
+    {
+      "id": "128-slice-ct",
+      "name": "128-Slice CT Angiography",
+      "category": "Radiology",
+      "turnaround": "2–4 hours",
+      "description": "Rapid low-dose coronary, chest, and stroke CT scanning available round the clock.",
+      "price": 4800
+    },
+    {
+      "id": "cardiac-echo",
+      "name": "2D Echo, ECG & TMT Lab",
+      "category": "Cardiology Diagnostics",
+      "turnaround": "Within 60 minutes",
+      "description": "Non-invasive cardiac function and stress testing performed by experienced technologists.",
+      "price": 2200
+    },
+    {
+      "id": "pathology-lab",
+      "name": "NABL Pathology & Biochemistry",
+      "category": "Laboratory",
+      "turnaround": "Same-day digital report",
+      "description": "Automated hematology, HbA1c, lipid panels, thyroid screening, and microbiology.",
+      "price": 950
+    }
+  ]
+}

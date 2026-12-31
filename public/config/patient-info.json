@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Patient Guide",
+  "title": "Patient Information & Admission Guide",
+  "description": "Everything patients and families need before an OPD visit, diagnostic scan, or planned admission.",
+  "sections": [
+    {
+      "title": "Before Your OPD Visit",
+      "items": [
+        "Carry a valid photo ID and any previous prescriptions, lab reports, or imaging scans.",
+        "Arrive 15 minutes early for registration and vitals assessment.",
+        "Fasting of 8–10 hours is recommended for lipid profile and fasting blood sugar tests."
+      ]
+    },
+    {
+      "title": "Planned Admission Checklist",
+      "items": [
+        "Bring your specialist’s admission advice note and insurance/TPA card if applicable.",
+        "Leave valuables and jewellery at home for safekeeping.",
+        "Our discharge desk provides written medication plans and follow-up schedules."
+      ]
+    },
+    {
+      "title": "Visiting Hours & Etiquette",
+      "items": [
+        "General wards: 10:00 AM – 12:00 PM and 5:00 PM – 7:00 PM daily.",
+        "Please sanitize hands before entering patient rooms and avoid visiting if unwell.",
+        "Keep mobile phones on silent mode inside clinical corridors."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Quick Help",
+  "title": "Frequently Asked Questions",
+  "description": "Clear answers about OPD timings, appointment enquiries, visiting hours, diagnostics, and billing.",
+  "items": [
+    {
+      "id": "faq-1",
+      "category": "Appointments",
+      "question": "How do I book an appointment or consultation enquiry?",
+      "answer": "Use the Appointment Enquiry page to pick your preferred department or specialist and send a direct WhatsApp message, call our front desk, or email us. We confirm final slot timings directly with you."
+    },
+    {
+      "id": "faq-2",
+      "category": "Pricing",
+      "question": "Are consultation fees and package prices transparent?",
+      "answer": "Yes. Standard consultation fees, diagnostic rates, and preventive health packages are published openly on our website so patients can plan ahead with confidence."
+    },
+    {
+      "id": "faq-3",
+      "category": "Emergency",
+      "question": "Is the Emergency Department open 24×7?",
+      "answer": "Yes. Our Emergency & Trauma bay, 24×7 cardiac cath lab, pharmacy, and critical care teams operate every day including weekends and public holidays."
+    },
+    {
+      "id": "faq-4",
+      "category": "Visiting",
+      "question": "What are the inpatient visiting hours?",
+      "answer": "General visiting hours are 10:00 AM – 12:00 PM and 5:00 PM – 7:00 PM. Only one attendant is permitted in ICU zones during designated slots to protect patient recovery."
+    }
+  ]
+}

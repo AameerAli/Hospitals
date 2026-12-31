@@ -1,0 +1,47 @@
+{
+  "eyebrow": "Centers of Excellence",
+  "title": "Specialized Clinical Departments",
+  "description": "Multidisciplinary departments equipped with dedicated ICUs, laminar-flow operation theatres, and experienced senior consultants.",
+  "items": [
+    {
+      "id": "cardiology",
+      "name": "Cardiology",
+      "slug": "cardiology",
+      "description": "Comprehensive interventional and preventive heart care with 24×7 cath lab, echocardiography, and cardiac rehabilitation.",
+      "icon": "HeartPulse",
+      "headDoctorName": "Dr. Arvind Krishnan",
+      "image": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=80",
+      "highlights": ["24×7 Cath Lab", "Complex Angioplasty", "Preventive Heart Clinics"]
+    },
+    {
+      "id": "neurology",
+      "name": "Neurology",
+      "slug": "neurology",
+      "description": "Advanced acute stroke care, epilepsy clinics, movement disorder management, and minimally invasive neuro-diagnostics.",
+      "icon": "Brain",
+      "headDoctorName": "Dr. Meera Deshmukh",
+      "image": "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=900&q=80",
+      "highlights": ["Stroke Thrombolysis", "3T MRI Neuro-Imaging", "EEG & EMG Lab"]
+    },
+    {
+      "id": "orthopedics",
+      "name": "Orthopedics",
+      "slug": "orthopedics",
+      "description": "Robotic knee and hip replacement, sports injury arthroscopy, trauma reconstruction, and spine care.",
+      "icon": "Bone",
+      "headDoctorName": "Dr. Siddharth Patel",
+      "image": "https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=900&q=80",
+      "highlights": ["Robotic Joint Replacement", "Sports Medicine", "Spine Surgery"]
+    },
+    {
+      "id": "pediatrics",
+      "name": "Pediatrics",
+      "slug": "pediatrics",
+      "description": "Newborn Level-III NICU, immunization clinics, developmental milestone tracking, and adolescent wellness programs.",
+      "icon": "Baby",
+      "headDoctorName": "Dr. Kavitha Iyer",
+      "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=80",
+      "highlights": ["Level-III NICU", "Immunization Clinic", "Child Wellness Checks"]
+    }
+  ]
+}

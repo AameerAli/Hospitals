@@ -1,0 +1,71 @@
+{
+  "eyebrow": "Transparent Care",
+  "title": "Medical Services & Health Packages",
+  "description": "Clearly priced diagnostics, outpatient procedures, and preventive screening packages curated by our senior clinicians.",
+  "items": [
+    {
+      "id": "2d-echo-doppler",
+      "departmentId": "cardiology",
+      "title": "2D Echocardiography & Color Doppler",
+      "category": "Diagnostics",
+      "description": "High-resolution cardiac ultrasound assessing chamber function, ejection fraction, and heart valves.",
+      "durationMinutes": 30,
+      "basePrice": 2800,
+      "discountedPrice": 2200,
+      "isPackage": false,
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "3t-brain-mri",
+      "departmentId": "neurology",
+      "title": "3 Tesla Brain MRI Scan",
+      "category": "Radiology",
+      "description": "Ultra-fast, low-noise 3T MRI imaging for stroke evaluation, headaches, and neurological screening.",
+      "durationMinutes": 45,
+      "basePrice": 7500,
+      "discountedPrice": 6200,
+      "isPackage": false,
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "executive-heart-package",
+      "departmentId": "cardiology",
+      "title": "Executive Heart Wellness Package",
+      "category": "Health Package",
+      "description": "Includes ECG, TMT, 2D Echo, Lipid Profile, HbA1c, and Senior Cardiologist consultation.",
+      "durationMinutes": 120,
+      "basePrice": 6500,
+      "discountedPrice": 4999,
+      "isPackage": true,
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "robotic-knee-consult",
+      "departmentId": "orthopedics",
+      "title": "Robotic Knee Replacement Consultation",
+      "category": "Surgery",
+      "description": "Complete biomechanical assessment, X-ray review, and individualized surgical planning.",
+      "durationMinutes": 40,
+      "basePrice": 1500,
+      "isPackage": false,
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "child-wellness-check",
+      "departmentId": "pediatrics",
+      "title": "Comprehensive Child Wellness Check",
+      "category": "Health Package",
+      "description": "Growth charting, developmental milestone screening, vision check, and immunization review.",
+      "durationMinutes": 45,
+      "basePrice": 2200,
+      "discountedPrice": 1799,
+      "isPackage": true,
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=80"
+    }
+  ]
+}

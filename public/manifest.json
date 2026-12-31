@@ -1,0 +1,16 @@
+{
+  "name": "Aurelia Multispeciality Hospital",
+  "short_name": "Aurelia Hospital",
+  "description": "NABH-accredited 350-bed tertiary care hospital in Indiranagar, Bengaluru.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F766E",
+  "icons": [
+    {
+      "src": "/resources/logo/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

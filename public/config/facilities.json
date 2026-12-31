@@ -1,0 +1,35 @@
+{
+  "eyebrow": "Infrastructure",
+  "title": "Hospital Facilities & Critical Care",
+  "description": "Purpose-built spaces engineered for clinical safety, infection control, and calm recovery for patients and families.",
+  "items": [
+    {
+      "id": "emergency-icu",
+      "title": "24×7 Emergency & Trauma Bay",
+      "category": "Critical Care",
+      "description": "Dedicated resuscitation bays, bedside ultrasound, trauma specialists, and direct ambulance entrance.",
+      "image": "https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "modular-ot",
+      "title": "Laminar-Flow Modular Operation Theatres",
+      "category": "Surgical Suites",
+      "description": "HEPA-filtered positive-pressure surgical suites designed for cardiac, neuro, and robotic joint surgeries.",
+      "image": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "private-rooms",
+      "title": "Quiet Inpatient & Family Suites",
+      "category": "Inpatient Care",
+      "description": "Sunlit private rooms with nurse call systems, ergonomic attendant seating, and clinical air filtration.",
+      "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "pharmacy",
+      "title": "24×7 In-House Pharmacy",
+      "category": "Support",
+      "description": "Temperature-controlled storage, verified medications, and discharge counselling by licensed pharmacists.",
+      "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80"
+    }
+  ]
+}

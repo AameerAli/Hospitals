@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Patient Stories",
+  "title": "Verified Testimonials",
+  "description": "Real experiences shared by patients and families cared for across our departments.",
+  "items": [
+    {
+      "id": "t1",
+      "patientName": "Rameshwar Joshi",
+      "departmentName": "Cardiology",
+      "rating": 5,
+      "comment": "Dr. Arvind Krishnan explained every step of my angioplasty clearly. The nursing team was attentive around the clock and billing was completely transparent.",
+      "treatmentDate": "November 2026"
+    },
+    {
+      "id": "t2",
+      "patientName": "Neha Kulkarni",
+      "departmentName": "Pediatrics",
+      "rating": 5,
+      "comment": "Reaching the clinic for our daughter’s wellness visit was seamless and we barely waited. Truly calm and hygienic environment.",
+      "treatmentDate": "December 2026"
+    },
+    {
+      "id": "t3",
+      "patientName": "Suresh Menon",
+      "departmentName": "Orthopedics",
+      "rating": 5,
+      "comment": "My mother walked comfortably within days of her robotic knee replacement. The physiotherapy and discharge guidance were exceptional.",
+      "treatmentDate": "October 2026"
+    }
+  ]
+}

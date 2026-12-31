@@ -1,0 +1,22 @@
+{
+  "primaryColor": "#0F766E",
+  "secondaryColor": "#0E7490",
+  "accentColor": "#0EA5E9",
+  "backgroundColor": "#F8FAFC",
+  "surfaceColor": "#FFFFFF",
+  "textColor": "#0F172A",
+  "mutedTextColor": "#475569",
+  "borderColor": "#E2E8F0",
+  "borderRadius": "14px",
+  "fontHeading": "'Plus Jakarta Sans', system-ui, sans-serif",
+  "fontBody": "'Inter', system-ui, sans-serif",
+  "motionSettings": {
+    "preset": "balanced",
+    "heroAnimation": true,
+    "scrollReveal": true,
+    "pointerParallax": true,
+    "pageTransitions": true,
+    "buttonMicroInteractions": true,
+    "durationScale": 1
+  }
+}
