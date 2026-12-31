@@ -56,6 +56,7 @@ export interface BrandingConfig {
   favicon: string;
   fallbackImage: string;
   copyrightText: string;
+  builtByText?: string;
   accreditationBadge: string;
 }
 

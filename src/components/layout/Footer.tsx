@@ -73,7 +73,12 @@ export default function Footer({ config }: { config: SiteConfig }) {
       <div className="border-t border-slate-800/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
           <span>{branding.copyrightText}</span>
-          {hospital.registrationNumber && <span>Reg. No: {hospital.registrationNumber}</span>}
+          <div className="flex flex-wrap items-center gap-3">
+            {hospital.registrationNumber && <span>Reg. No: {hospital.registrationNumber}</span>}
+            {branding.builtByText && (
+              <span className="font-semibold text-slate-400">{branding.builtByText}</span>
+            )}
+          </div>
         </div>
       </div>
     </footer>

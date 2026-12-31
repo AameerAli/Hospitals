@@ -57,6 +57,7 @@ const FALLBACK_CONFIG: SiteConfig = {
     favicon: '/resources/logo/favicon.svg',
     fallbackImage: DEFAULT_FALLBACK_IMAGE,
     copyrightText: '© 2026 Hospital. All rights reserved.',
+    builtByText: 'Built By BWT',
     accreditationBadge: 'Accredited Healthcare',
   },
   navigation: {
