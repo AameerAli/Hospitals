@@ -67,7 +67,7 @@ export class D1DatabaseProvider implements DatabaseProvider {
 
   async migrate(): Promise<void> {
     for (const stmt of SQLITE_MIGRATION_STATEMENTS) {
-      await this.d1.exec(stmt);
+      await this.d1.prepare(stmt).run();
     }
     const existing = await this.queryOne<{ version: string }>(
       'SELECT version FROM schema_migrations WHERE version = ?',
