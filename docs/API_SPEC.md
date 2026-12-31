@@ -18,7 +18,7 @@ Base URL: `/api/v1`
 ## Platform Super Admin
 - `GET /platform/overview` — Platform metrics, tenants & plans
 - `GET /platform/plans` / `POST /platform/plans` — Subscription plans
-- `POST /platform/tenants` — Register new hospital tenant (+ optional admin)
+- `POST /platform/tenants` — Register new hospital tenant (+ optional admin )
 - `GET /platform/tenants/:tenantId/export` — Full tenant portable export with SHA-256 checksum
 - `POST /platform/migration/verify` — Live migration & checksum verification test
 
