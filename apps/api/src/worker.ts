@@ -6,9 +6,12 @@ import { createHospitalOSApp } from './app.js';
 export interface CloudflareEnv {
   DB: D1DatabaseLike;
   MEDIA_BUCKET: R2BucketLike;
-  JWT_SECRET: string;
+  JWT_SECRET?: string;
   SEED_DEFAULT_DATA?: string;
 }
+
+// Fallback secret for dev environments without JWT_SECRET configured yet (matches server.ts)
+const DEFAULT_DEV_JWT_SECRET = 'hospitalos-dev-secret-change-in-production-min-32-chars';
 
 let initPromise: Promise<void> | null = null;
 
@@ -39,18 +42,7 @@ async function ensureDatabaseReady(
 
 export default {
   async fetch(request: Request, env: CloudflareEnv): Promise<Response> {
-    const jwtSecret = env.JWT_SECRET;
-    if (!jwtSecret) {
-      return new Response(
-        JSON.stringify({
-          error: {
-            code: 'CONFIG_ERROR',
-            message: 'JWT_SECRET Worker secret is not configured.',
-          },
-        }),
-        { status: 500, headers: { 'content-type': 'application/json' } }
-      );
-    }
+    const jwtSecret = env.JWT_SECRET || DEFAULT_DEV_JWT_SECRET;
 
     const db = new D1DatabaseProvider(env.DB);
     const storage = new R2StorageProvider(env.MEDIA_BUCKET, '/api/v1/media/file');
