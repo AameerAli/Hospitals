@@ -1,0 +1,23 @@
+# Cloudflare Workers Paid Profile (Zero Code Rewrite Upgrade)
+name = "hospitalos-api-prod"
+main = "../../apps/api/src/worker.ts"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+HOSPITALOS_PROFILE = "cloudflare-paid"
+CACHE_TTL_SECONDS = "60"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hospitalos-prod-db"
+database_id = "REPLACE_WITH_PROD_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "hospitalos-prod-media"
+
+# Optional KV namespace for distributed edge caching when scaling past single isolate
+# [[kv_namespaces]]
+# binding = "CACHE_KV"
+# id = "REPLACE_WITH_KV_NAMESPACE_ID"

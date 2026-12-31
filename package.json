@@ -1,0 +1,29 @@
+{
+  "name": "hospitalos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-tenant white-label Hospital Website & Management SaaS Platform",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace @hospitalos/api run dev",
+    "dev:web": "npm --workspace @hospitalos/web run dev",
+    "dev:all": "node scripts/dev.mjs",
+    "build": "npm run build:packages && npm --workspace @hospitalos/api run build && npm --workspace @hospitalos/web run build",
+    "build:packages": "tsc -b packages/domain packages/validation packages/database packages/storage packages/auth packages/audit packages/application",
+    "typecheck": "tsc -b --noEmit packages/domain packages/validation packages/database packages/storage packages/auth packages/audit packages/application && npm --workspace @hospitalos/api run typecheck && npm --workspace @hospitalos/web run typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "seed": "node --experimental-strip-types apps/api/src/scripts/seed.ts",
+    "migrate:db": "node --experimental-strip-types apps/api/src/scripts/migrate.ts",
+    "db:export": "node --experimental-strip-types apps/api/src/scripts/export-tenant.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.0"
+  }
+}

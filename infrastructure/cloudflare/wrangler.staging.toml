@@ -1,0 +1,17 @@
+# Cloudflare Staging Profile (Isolated from Production)
+name = "hospitalos-api-staging"
+main = "../../apps/api/src/worker.ts"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+HOSPITALOS_PROFILE = "cloudflare-staging"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hospitalos-staging-db"
+database_id = "REPLACE_WITH_STAGING_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "hospitalos-staging-media"

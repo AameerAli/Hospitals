@@ -1,0 +1,41 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: hospitalos
+      POSTGRES_USER: hospitalos
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-hospitalos_change_me}
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hospitalos"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: ../..
+      dockerfile: infrastructure/docker/Dockerfile
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    environment:
+      HOSPITALOS_ENV: docker
+      PORT: 3001
+      DB_PROVIDER: sqlite
+      SQLITE_PATH: /app/data/hospitalos.db
+      LOCAL_STORAGE_PATH: /app/data/uploads
+      JWT_SECRET: ${JWT_SECRET:-change-this-to-a-strong-32-char-secret}
+    volumes:
+      - hospitalos_data:/app/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  pg_data:
+  hospitalos_data:
